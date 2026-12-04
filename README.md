@@ -52,7 +52,7 @@ The database contains a table named `fleet_trips` under the `public` schema. The
 
 
 ## Software Video demostration
-Software[are Demo Video](http://youtube.link.goes.here)
+Vdeo: https://www.loom.com/share/356074ff5b1d46a2a7ab31a9a1f82bf6
 
 ### Database Security
 
